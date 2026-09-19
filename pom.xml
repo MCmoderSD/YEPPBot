@@ -52,14 +52,14 @@
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>Helix-API</artifactId>
-            <version>2.3.11</version>
+            <version>2.3.12</version>
         </dependency>
 
         <!-- HTTPS-Server -->
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>HTTPS-Server</artifactId>
-            <version>3.1.10</version>
+            <version>3.1.11</version>
         </dependency>
 
         <!-- JSON Utility -->
@@ -80,7 +80,7 @@
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>OpenAI</artifactId>
-            <version>3.3.15</version>
+            <version>3.4.2</version>
         </dependency>
 
         <!-- OpenWeatherMap -->
@@ -108,14 +108,14 @@
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
-            <version>2.0.18</version>
+            <version>2.0.19</version>
         </dependency>
 
         <!-- XxHash -->
         <dependency>
             <groupId>at.yawk.lz4</groupId>
             <artifactId>lz4-java</artifactId>
-            <version>1.11.1</version>
+            <version>1.11.3</version>
         </dependency>
 
         <!-- Jackson Databind -->
