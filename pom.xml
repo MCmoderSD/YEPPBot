@@ -52,14 +52,14 @@
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>Helix-API</artifactId>
-            <version>2.3.13</version>
+            <version>2.3.15</version>
         </dependency>
 
         <!-- HTTPS-Server -->
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>HTTPS-Server</artifactId>
-            <version>3.1.12</version>
+            <version>3.1.13</version>
         </dependency>
 
         <!-- JSON Utility -->
@@ -80,7 +80,7 @@
         <dependency>
             <groupId>de.MCmoderSD</groupId>
             <artifactId>OpenAI</artifactId>
-            <version>3.4.3</version>
+            <version>3.4.6</version>
         </dependency>
 
         <!-- OpenWeatherMap -->
